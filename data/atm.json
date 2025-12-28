@@ -1,0 +1,37 @@
+[
+  { "name": "ATM Vietcombank Hồ Gươm", "lat": 21.028511, "lng": 105.854167 },
+  { "name": "ATM BIDV Trần Hưng Đạo", "lat": 21.021890, "lng": 105.848640 },
+  { "name": "ATM Techcombank Bà Triệu", "lat": 21.013500, "lng": 105.852300 },
+  { "name": "ATM VietinBank Hai Bà Trưng", "lat": 21.018900, "lng": 105.847200 },
+  { "name": "ATM Agribank Phố Huế", "lat": 21.016200, "lng": 105.851800 },
+
+  { "name": "ATM Vietcombank Kim Mã", "lat": 21.033900, "lng": 105.814500 },
+  { "name": "ATM BIDV Nguyễn Chí Thanh", "lat": 21.022600, "lng": 105.806900 },
+  { "name": "ATM Techcombank Láng Hạ", "lat": 21.017800, "lng": 105.809300 },
+  { "name": "ATM VietinBank Đê La Thành", "lat": 21.026300, "lng": 105.819700 },
+  { "name": "ATM Agribank Giảng Võ", "lat": 21.029400, "lng": 105.825100 },
+
+  { "name": "ATM Vietcombank Cầu Giấy", "lat": 21.036800, "lng": 105.789900 },
+  { "name": "ATM BIDV Trần Thái Tông", "lat": 21.036200, "lng": 105.784600 },
+  { "name": "ATM Techcombank Duy Tân", "lat": 21.034100, "lng": 105.781400 },
+  { "name": "ATM VietinBank Xuân Thủy", "lat": 21.036900, "lng": 105.794300 },
+  { "name": "ATM Agribank Hoàng Quốc Việt", "lat": 21.046500, "lng": 105.800200 },
+
+  { "name": "ATM Vietcombank Times City", "lat": 20.998900, "lng": 105.868600 },
+  { "name": "ATM BIDV Minh Khai", "lat": 21.002300, "lng": 105.864900 },
+  { "name": "ATM Techcombank Nguyễn Khoái", "lat": 21.004600, "lng": 105.861200 },
+  { "name": "ATM VietinBank Lĩnh Nam", "lat": 20.991700, "lng": 105.861500 },
+  { "name": "ATM Agribank Tam Trinh", "lat": 20.989400, "lng": 105.868900 },
+
+  { "name": "ATM Vietcombank Mỹ Đình", "lat": 21.028900, "lng": 105.776200 },
+  { "name": "ATM BIDV Hàm Nghi", "lat": 21.030700, "lng": 105.779800 },
+  { "name": "ATM Techcombank Keangnam", "lat": 21.017400, "lng": 105.783900 },
+  { "name": "ATM VietinBank Phạm Hùng", "lat": 21.025200, "lng": 105.780400 },
+  { "name": "ATM Agribank Mễ Trì", "lat": 21.014600, "lng": 105.781700 },
+
+  { "name": "ATM Vietcombank Long Biên", "lat": 21.046200, "lng": 105.889300 },
+  { "name": "ATM BIDV Nguyễn Văn Cừ", "lat": 21.049900, "lng": 105.887100 },
+  { "name": "ATM Techcombank Aeon Mall Long Biên", "lat": 21.028200, "lng": 105.888900 },
+  { "name": "ATM VietinBank Thạch Bàn", "lat": 21.021400, "lng": 105.892600 },
+  { "name": "ATM Agribank Sài Đồng", "lat": 21.032800, "lng": 105.900100 }
+]
